@@ -1,3 +1,5 @@
+
+
 # templatereq
 A Go library to replace strings in a template using custom functions or map values. It supports different hash functions, base64 encoding, date manipulation, and more. This library uses regex to replace the values in a given string based on the provided map. It also provides a variety of string manipulation functions.
 
@@ -18,14 +20,14 @@ A Go library to replace strings in a template using custom functions or map valu
 
 ### Installing
 ```
-go get github.com/<your_username>/templatereq
+go get github.com/asyrafduyshart/templatereq
 ```
 
 ## Usage
 
 ```go
 import (
-    "github.com/<your_username>/templatereq"
+    "github.com/asyrafduyshart/templatereq"
 )
 
 // Create a map for the template replacements
